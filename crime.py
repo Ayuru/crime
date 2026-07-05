@@ -32,6 +32,7 @@ plt.gca().set_axisbelow(True)
 plt.xticks(rotation = 0)
 plt.show()
 
+#Z Wikipedii nie dało się pobrać danych
 data = pd.read_html('https://worldpopulationreview.com/states', header=0)
 population = data[0]
 population = population[["State", "2026 Pop. ↓"]].rename(columns={"2026 Pop. ↓": "Population"})
